@@ -58,7 +58,7 @@ Most of my professional code lives in private repositories, so GitHub can't show
 | **Data** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
 | **Payments** | ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Braintree](https://img.shields.io/badge/Braintree-000000?style=flat-square&logo=braintree&logoColor=white) ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white) |
 | **Testing and quality** | ![PHPUnit](https://img.shields.io/badge/PHPUnit-777BB4?style=flat-square&logo=php&logoColor=white) ![Pest](https://img.shields.io/badge/Pest-F472B6?style=flat-square) ![Larastan](https://img.shields.io/badge/Larastan-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Bruno](https://img.shields.io/badge/Bruno-F5A623?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 
 ---
@@ -98,7 +98,19 @@ Most of my professional code lives in private repositories, so GitHub can't show
 - **Architecture:** refactored from a single-file prototype into components, with data separated from UI
 - **Process:** every change shipped as its own PR; [the PR history](https://github.com/shiwali-saraswat-dev/food-delivery-app-react/pulls?q=is%3Apr) shows the progression and the reasoning behind implementation choices
 
-`React` `Parcel` `JavaScript` `CSS`
+`React` `Redux Toolkit` `Parcel` `JavaScript` `CSS`
+
+### [Netflix GPT](https://github.com/shiwali-saraswat-dev/netflix-gpt) · ✅ v1.0
+
+*A Netflix-style movie discovery app with AI-powered search, built while following the Namaste React course.*
+
+- **AI search:** describe what you want to watch; Google Gemini suggests movies, and each title is looked up on TMDB
+- **Authentication:** Firebase sign up, sign in, sign out and profile update, with protected routes
+- **Browse:** auto-playing background trailer and Now Playing, Top Rated and Popular rows
+- **State and reuse:** Redux Toolkit slices for user, movie and GPT data, custom hooks and reusable movie components
+- **UX:** responsive layout with an English and Hindi interface
+
+`React` `Redux Toolkit` `Vite` `Tailwind CSS` `React Router` `Firebase` `TMDB API` `Gemini API`
 
 ---
 
@@ -128,6 +140,7 @@ Most of my professional code lives in private repositories, so GitHub can't show
 ## 🎓 Certifications
 
 - [Namaste JavaScript](https://namastedev.com/shiwalisaraswat/certificates/namaste-javascript)
+- [Namaste React](https://namastedev.com/shiwalisaraswat/certificates/namaste-react)
 
 ---
 
